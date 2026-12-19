@@ -1,9 +1,5 @@
-### Hi there 👋
+# MichalElektro87
 
-Check out my games:
+![Theme graphic](assets/theme.svg)
 
-https://play.google.com/store/apps/details?id=com.terminusone.game
-
-and itch.io
-
-https://emka-studios.itch.io/
+This repository contains the GitHub profile README and portfolio overview.
